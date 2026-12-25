@@ -7,18 +7,18 @@ Cloud Storage for all the problems, interview notes, and learning resources.
 - **Java**
 - **C++** (other times)
 
-## 📚 Interview & Placement Notes
+## 📚 Uploaded from PC
 
-Deduplicated PDF notes organized under [`Interview & Placement Notes/`](./Interview%20%26%20Placement%20Notes):
+Deduplicated PDF notes uploaded from local PC, organized under [`Uploaded from PC/`](./Uploaded%20from%20PC):
 
 | Topic | Contents |
 | :--- | :--- |
-| [**DSA**](./Interview%20%26%20Placement%20Notes/DSA) | 20 DSA Patterns, Blind 75 LeetCode Questions |
-| [**SQL & DBMS**](./Interview%20%26%20Placement%20Notes/SQL-DBMS) | Handwritten SQL Notes, LeetCode SQL 50 Challenge, 50 SQL LeetCode Questions, DBMS Full Notes (Love Babbar), SQL Notes |
-| [**Java**](./Interview%20%26%20Placement%20Notes/Java) | Technical Interview Q&A, Most Asked Core Java Coding Questions, Java Interview Questions (Sets 1 & 2) |
-| [**OOPs**](./Interview%20%26%20Placement%20Notes/OOPs) | 50 OOPs Interview Questions, Top 50 OOPs Questions, OOPs Important Questions, OOPs Interview Questions |
-| [**OS**](./Interview%20%26%20Placement%20Notes/OS) | OS Full Notes |
-| [**Interview Tips**](./Interview%20%26%20Placement%20Notes/Interview-Tips) | Toughest Interview Questions, Interview Tips to Keep in Mind |
+| [**DSA**](./Uploaded%20from%20PC/DSA) | 20 DSA Patterns, Blind 75 LeetCode Questions |
+| [**SQL & DBMS**](./Uploaded%20from%20PC/SQL-DBMS) | Handwritten SQL Notes, LeetCode SQL 50 Challenge, 50 SQL LeetCode Questions, DBMS Full Notes (Love Babbar), SQL Notes |
+| [**Java**](./Uploaded%20from%20PC/Java) | Technical Interview Q&A, Most Asked Core Java Coding Questions, Java Interview Questions (Sets 1 & 2) |
+| [**OOPs**](./Uploaded%20from%20PC/OOPs) | 50 OOPs Interview Questions, Top 50 OOPs Questions, OOPs Important Questions, OOPs Interview Questions |
+| [**OS**](./Uploaded%20from%20PC/OS) | OS Full Notes |
+| [**Interview Tips**](./Uploaded%20from%20PC/Interview-Tips) | Toughest Interview Questions, Interview Tips to Keep in Mind |
 
 ## 🔗 External GitHub Resources
 
