@@ -13,7 +13,7 @@ Deduplicated PDF notes uploaded from local PC, organized under [`Uploaded from P
 
 | Topic | Contents |
 | :--- | :--- |
-| [**DSA**](./Uploaded%20from%20PC/DSA) | 20 DSA Patterns, Blind 75 LeetCode Questions, Bit Manipulation Tricks |
+| [**DSA**](./Uploaded%20from%20PC/DSA) | 20 DSA Patterns, Blind 75 LeetCode Questions, 60 Days DSA Challenge, Bit Manipulation Tricks |
 | [**SQL & DBMS**](./Uploaded%20from%20PC/SQL-DBMS) | Handwritten SQL Notes, LeetCode SQL 50 Challenge, 50 SQL LeetCode Questions, DBMS Full Notes (Love Babbar), DBMS GATE Notes, SQL Placement Prep Notes, SQL Notes |
 | [**Java**](./Uploaded%20from%20PC/Java) | Technical Interview Q&A, Most Asked Core Java Coding Questions, Java Interview Questions (Sets 1 & 2) |
 | [**OOPs**](./Uploaded%20from%20PC/OOPs) | 50 OOPs Interview Questions, Top 50 OOPs Questions, OOPs Important Questions, OOPs Interview Questions |
