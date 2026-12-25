@@ -13,11 +13,13 @@ Deduplicated PDF notes uploaded from local PC, organized under [`Uploaded from P
 
 | Topic | Contents |
 | :--- | :--- |
-| [**DSA**](./Uploaded%20from%20PC/DSA) | 20 DSA Patterns, Blind 75 LeetCode Questions |
-| [**SQL & DBMS**](./Uploaded%20from%20PC/SQL-DBMS) | Handwritten SQL Notes, LeetCode SQL 50 Challenge, 50 SQL LeetCode Questions, DBMS Full Notes (Love Babbar), SQL Notes |
+| [**DSA**](./Uploaded%20from%20PC/DSA) | 20 DSA Patterns, Blind 75 LeetCode Questions, Bit Manipulation Tricks |
+| [**SQL & DBMS**](./Uploaded%20from%20PC/SQL-DBMS) | Handwritten SQL Notes, LeetCode SQL 50 Challenge, 50 SQL LeetCode Questions, DBMS Full Notes (Love Babbar), DBMS GATE Notes, SQL Placement Prep Notes, SQL Notes |
 | [**Java**](./Uploaded%20from%20PC/Java) | Technical Interview Q&A, Most Asked Core Java Coding Questions, Java Interview Questions (Sets 1 & 2) |
 | [**OOPs**](./Uploaded%20from%20PC/OOPs) | 50 OOPs Interview Questions, Top 50 OOPs Questions, OOPs Important Questions, OOPs Interview Questions |
-| [**OS**](./Uploaded%20from%20PC/OS) | OS Full Notes |
+| [**OS**](./Uploaded%20from%20PC/OS) | OS Full Notes, OS in 6 Hours |
+| [**Computer Networks**](./Uploaded%20from%20PC/Computer-Networks) | CN in 5 Hours, CN All Units |
+| [**Distributed Computing**](./Uploaded%20from%20PC/Distributed-Computing) | Distributed Computing Important Questions |
 | [**Interview Tips**](./Uploaded%20from%20PC/Interview-Tips) | Toughest Interview Questions, Interview Tips to Keep in Mind |
 
 ## 🔗 External GitHub Resources
