@@ -18,7 +18,7 @@ Deduplicated PDF notes uploaded from local PC, organized under [`Uploaded from P
 | [**Java**](./Uploaded%20from%20PC/Java) | Technical Interview Q&A, Most Asked Core Java Coding Questions, Java Interview Questions (Sets 1 & 2) |
 | [**OOPs**](./Uploaded%20from%20PC/OOPs) | 50 OOPs Interview Questions, Top 50 OOPs Questions, OOPs Important Questions, OOPs Interview Questions |
 | [**OS**](./Uploaded%20from%20PC/OS) | OS Full Notes, OS in 6 Hours |
-| [**Computer Networks**](./Uploaded%20from%20PC/Computer-Networks) | CN in 5 Hours, CN All Units |
+| [**Computer Networks**](./Uploaded%20from%20PC/Computer-Networks) | CN in 5 Hours, CN All Units, Computer Networks (CS425) Advanced |
 | [**Distributed Computing**](./Uploaded%20from%20PC/Distributed-Computing) | Distributed Computing Important Questions |
 | [**Interview Tips**](./Uploaded%20from%20PC/Interview-Tips) | Toughest Interview Questions, Interview Tips to Keep in Mind |
 
